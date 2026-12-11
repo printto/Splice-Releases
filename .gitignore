@@ -1,0 +1,6 @@
+# Installers go up as GitHub release attachments, never into git history.
+*.dmg
+*.exe
+*.AppImage
+*.blockmap
+.DS_Store
